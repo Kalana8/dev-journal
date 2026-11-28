@@ -233,3 +233,6 @@ Idempotency keys on POST endpoints prevent duplicate submissions from flaky mobi
 
 ## 2026-11-28
 Postgres partial indexes (CREATE INDEX ... WHERE ...) can shrink index size a lot when you only ever query a subset of rows.
+
+## 2026-11-28
+console.log debugging is fine right up until production — then it's a silent perf and log-noise cost.
