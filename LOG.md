@@ -236,3 +236,6 @@ Postgres partial indexes (CREATE INDEX ... WHERE ...) can shrink index size a lo
 
 ## 2026-11-28
 console.log debugging is fine right up until production — then it's a silent perf and log-noise cost.
+
+## 2026-11-29
+A composite index only helps a query if the leading column is used in the WHERE clause — column order matters.
