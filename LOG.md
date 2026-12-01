@@ -239,3 +239,6 @@ console.log debugging is fine right up until production — then it's a silent p
 
 ## 2026-11-29
 A composite index only helps a query if the leading column is used in the WHERE clause — column order matters.
+
+## 2026-12-01
+TypeScript's strict mode catches a surprising number of real bugs, not just style nits — worth the initial pain of turning it on.
