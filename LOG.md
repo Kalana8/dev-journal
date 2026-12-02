@@ -242,3 +242,6 @@ A composite index only helps a query if the leading column is used in the WHERE 
 
 ## 2026-12-01
 TypeScript's strict mode catches a surprising number of real bugs, not just style nits — worth the initial pain of turning it on.
+
+## 2026-12-02
+A loading skeleton that matches the real layout feels faster than a spinner, even at the same actual load time.
