@@ -245,3 +245,6 @@ TypeScript's strict mode catches a surprising number of real bugs, not just styl
 
 ## 2026-12-02
 A loading skeleton that matches the real layout feels faster than a spinner, even at the same actual load time.
+
+## 2026-12-03
+Testing the unhappy path (network failure, empty state, permission denied) catches more real bugs than testing the happy path twice.
