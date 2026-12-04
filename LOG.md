@@ -248,3 +248,6 @@ A loading skeleton that matches the real layout feels faster than a spinner, eve
 
 ## 2026-12-03
 Testing the unhappy path (network failure, empty state, permission denied) catches more real bugs than testing the happy path twice.
+
+## 2026-12-04
+Next.js server actions still need their own input validation — never trust the client just because the call looks server-side.
