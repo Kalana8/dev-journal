@@ -251,3 +251,6 @@ Testing the unhappy path (network failure, empty state, permission denied) catch
 
 ## 2026-12-04
 Next.js server actions still need their own input validation — never trust the client just because the call looks server-side.
+
+## 2026-12-05
+A composite index only helps a query if the leading column is used in the WHERE clause — column order matters.
