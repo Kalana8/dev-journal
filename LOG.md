@@ -254,3 +254,6 @@ Next.js server actions still need their own input validation — never trust the
 
 ## 2026-12-05
 A composite index only helps a query if the leading column is used in the WHERE clause — column order matters.
+
+## 2026-12-06
+Log structured JSON, not free-text strings — it's the difference between grepping and actually querying your logs later.
