@@ -257,3 +257,6 @@ A composite index only helps a query if the leading column is used in the WHERE 
 
 ## 2026-12-06
 Log structured JSON, not free-text strings — it's the difference between grepping and actually querying your logs later.
+
+## 2026-12-08
+Vercel's edge config and ISR revalidation are a cheap way to get near-static performance on data that changes a few times a day.
