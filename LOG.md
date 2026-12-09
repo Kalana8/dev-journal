@@ -260,3 +260,6 @@ Log structured JSON, not free-text strings — it's the difference between grepp
 
 ## 2026-12-08
 Vercel's edge config and ISR revalidation are a cheap way to get near-static performance on data that changes a few times a day.
+
+## 2026-12-09
+React's key prop should be a stable ID, never an array index, if the list can reorder or filter.
