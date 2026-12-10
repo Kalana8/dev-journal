@@ -263,3 +263,6 @@ Vercel's edge config and ISR revalidation are a cheap way to get near-static per
 
 ## 2026-12-09
 React's key prop should be a stable ID, never an array index, if the list can reorder or filter.
+
+## 2026-12-10
+Edge functions are great for latency-sensitive reads, but keep anything with side effects on a normal server you can retry safely.
