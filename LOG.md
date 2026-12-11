@@ -266,3 +266,6 @@ React's key prop should be a stable ID, never an array index, if the list can re
 
 ## 2026-12-10
 Edge functions are great for latency-sensitive reads, but keep anything with side effects on a normal server you can retry safely.
+
+## 2026-12-11
+Node's structuredClone() is a built-in deep clone — no need for JSON.parse(JSON.stringify()) anymore.
