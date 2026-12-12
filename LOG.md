@@ -269,3 +269,6 @@ Edge functions are great for latency-sensitive reads, but keep anything with sid
 
 ## 2026-12-11
 Node's structuredClone() is a built-in deep clone — no need for JSON.parse(JSON.stringify()) anymore.
+
+## 2026-12-12
+React Query's staleTime vs cacheTime confusion is the #1 cause of "why is this refetching so much" bugs.
