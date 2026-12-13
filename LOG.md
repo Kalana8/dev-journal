@@ -272,3 +272,6 @@ Node's structuredClone() is a built-in deep clone — no need for JSON.parse(JSO
 
 ## 2026-12-12
 React Query's staleTime vs cacheTime confusion is the #1 cause of "why is this refetching so much" bugs.
+
+## 2026-12-13
+Multi-tenant SaaS: always scope queries by tenant_id at the query-builder level, not just in RLS, so a bug fails loudly instead of leaking data.
