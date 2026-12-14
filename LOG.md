@@ -275,3 +275,6 @@ React Query's staleTime vs cacheTime confusion is the #1 cause of "why is this r
 
 ## 2026-12-13
 Multi-tenant SaaS: always scope queries by tenant_id at the query-builder level, not just in RLS, so a bug fails loudly instead of leaking data.
+
+## 2026-12-14
+Cache invalidation is still one of the two hard problems in computer science — design the invalidation strategy before you cache anything.
