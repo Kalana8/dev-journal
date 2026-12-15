@@ -278,3 +278,6 @@ Multi-tenant SaaS: always scope queries by tenant_id at the query-builder level,
 
 ## 2026-12-14
 Cache invalidation is still one of the two hard problems in computer science — design the invalidation strategy before you cache anything.
+
+## 2026-12-15
+Long-running Node processes should always have a health check endpoint — you can't fix what you can't see is broken.
