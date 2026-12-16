@@ -284,3 +284,6 @@ Long-running Node processes should always have a health check endpoint — you c
 
 ## 2026-12-16
 Node's structuredClone() is a built-in deep clone — no need for JSON.parse(JSON.stringify()) anymore.
+
+## 2026-12-16
+console.log debugging is fine right up until production — then it's a silent perf and log-noise cost.
