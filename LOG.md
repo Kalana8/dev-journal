@@ -281,3 +281,6 @@ Cache invalidation is still one of the two hard problems in computer science —
 
 ## 2026-12-15
 Long-running Node processes should always have a health check endpoint — you can't fix what you can't see is broken.
+
+## 2026-12-16
+Node's structuredClone() is a built-in deep clone — no need for JSON.parse(JSON.stringify()) anymore.
