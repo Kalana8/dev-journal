@@ -290,3 +290,6 @@ console.log debugging is fine right up until production — then it's a silent p
 
 ## 2026-12-17
 Cache invalidation is still one of the two hard problems in computer science — design the invalidation strategy before you cache anything.
+
+## 2026-12-18
+Cache invalidation is still one of the two hard problems in computer science — design the invalidation strategy before you cache anything.
