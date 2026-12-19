@@ -293,3 +293,6 @@ Cache invalidation is still one of the two hard problems in computer science —
 
 ## 2026-12-18
 Cache invalidation is still one of the two hard problems in computer science — design the invalidation strategy before you cache anything.
+
+## 2026-12-19
+useMemo and useCallback aren't free — only reach for them when a child is memoized or a computation is genuinely expensive.
