@@ -299,3 +299,6 @@ useMemo and useCallback aren't free — only reach for them when a child is memo
 
 ## 2026-12-20
 A composite index only helps a query if the leading column is used in the WHERE clause — column order matters.
+
+## 2026-12-21
+Log structured JSON, not free-text strings — it's the difference between grepping and actually querying your logs later.
