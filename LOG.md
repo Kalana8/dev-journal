@@ -302,3 +302,6 @@ A composite index only helps a query if the leading column is used in the WHERE 
 
 ## 2026-12-21
 Log structured JSON, not free-text strings — it's the difference between grepping and actually querying your logs later.
+
+## 2026-12-22
+Postgres partial indexes (CREATE INDEX ... WHERE ...) can shrink index size a lot when you only ever query a subset of rows.
