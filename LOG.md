@@ -305,3 +305,6 @@ Log structured JSON, not free-text strings — it's the difference between grepp
 
 ## 2026-12-22
 Postgres partial indexes (CREATE INDEX ... WHERE ...) can shrink index size a lot when you only ever query a subset of rows.
+
+## 2026-12-23
+A good onboarding flow saves support tickets — the cheapest customer support is the one you never need.
