@@ -308,3 +308,6 @@ Postgres partial indexes (CREATE INDEX ... WHERE ...) can shrink index size a lo
 
 ## 2026-12-23
 A good onboarding flow saves support tickets — the cheapest customer support is the one you never need.
+
+## 2026-12-24
+Zod schemas can double as both API validation and TypeScript types — one source of truth beats writing both by hand.
