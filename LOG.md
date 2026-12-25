@@ -311,3 +311,6 @@ A good onboarding flow saves support tickets — the cheapest customer support i
 
 ## 2026-12-24
 Zod schemas can double as both API validation and TypeScript types — one source of truth beats writing both by hand.
+
+## 2026-12-25
+Supabase Realtime subscriptions can pile up fast if components don't clean up on unmount — always return the unsubscribe function.
