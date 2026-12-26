@@ -314,3 +314,6 @@ Zod schemas can double as both API validation and TypeScript types — one sourc
 
 ## 2026-12-25
 Supabase Realtime subscriptions can pile up fast if components don't clean up on unmount — always return the unsubscribe function.
+
+## 2026-12-26
+Supabase Row Level Security policies are evaluated per-row — write them with an index-friendly WHERE clause or they'll silently slow every query.
