@@ -317,3 +317,6 @@ Supabase Realtime subscriptions can pile up fast if components don't clean up on
 
 ## 2026-12-26
 Supabase Row Level Security policies are evaluated per-row — write them with an index-friendly WHERE clause or they'll silently slow every query.
+
+## 2026-12-27
+Edge functions are great for latency-sensitive reads, but keep anything with side effects on a normal server you can retry safely.
