@@ -320,3 +320,6 @@ Supabase Row Level Security policies are evaluated per-row — write them with a
 
 ## 2026-12-27
 Edge functions are great for latency-sensitive reads, but keep anything with side effects on a normal server you can retry safely.
+
+## 2026-12-29
+Supabase Row Level Security policies are evaluated per-row — write them with an index-friendly WHERE clause or they'll silently slow every query.
