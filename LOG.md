@@ -323,3 +323,6 @@ Edge functions are great for latency-sensitive reads, but keep anything with sid
 
 ## 2026-12-29
 Supabase Row Level Security policies are evaluated per-row — write them with an index-friendly WHERE clause or they'll silently slow every query.
+
+## 2026-12-29
+Batch your database writes where you can — N+1 writes are just as costly as N+1 reads.
