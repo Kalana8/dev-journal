@@ -326,3 +326,6 @@ Supabase Row Level Security policies are evaluated per-row — write them with a
 
 ## 2026-12-29
 Batch your database writes where you can — N+1 writes are just as costly as N+1 reads.
+
+## 2026-12-30
+Testing the unhappy path (network failure, empty state, permission denied) catches more real bugs than testing the happy path twice.
