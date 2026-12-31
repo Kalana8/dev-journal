@@ -329,3 +329,6 @@ Batch your database writes where you can — N+1 writes are just as costly as N+
 
 ## 2026-12-30
 Testing the unhappy path (network failure, empty state, permission denied) catches more real bugs than testing the happy path twice.
+
+## 2026-12-31
+Webhooks from payment providers (Stripe, PayPal) should be idempotent — a retry should never double-charge or double-fulfill.
