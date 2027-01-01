@@ -332,3 +332,6 @@ Testing the unhappy path (network failure, empty state, permission denied) catch
 
 ## 2026-12-31
 Webhooks from payment providers (Stripe, PayPal) should be idempotent — a retry should never double-charge or double-fulfill.
+
+## 2027-01-01
+Edge functions are great for latency-sensitive reads, but keep anything with side effects on a normal server you can retry safely.
